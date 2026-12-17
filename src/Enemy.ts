@@ -17,7 +17,7 @@ export abstract class Enemy {
         const valid = combatants.filter((combatant) => combatant !== this);
         if (valid.length === 0) return null;
         const randomIndex = Math.floor(Math.random() * valid.length);
-        return combatants[randomIndex];
+        return valid[randomIndex];
     }
 
     attack(opponent: Enemy): void {
