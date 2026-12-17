@@ -2,7 +2,7 @@ import { Enemy } from "../Enemy";
 import { KNIGHT_CONFIG } from "../Config/KNIGHT_CONFIG";
 
 class Knight extends Enemy {
-    constructor(public name: string, maxHp: number) { super(maxHp, maxHp) };
+    constructor(maxHp: number) { super(maxHp, maxHp) };
 
     protected override performAttack(opponent: Enemy): void {
         opponent.recieveDamage(KNIGHT_CONFIG.ATTACK_DAMAGE);
