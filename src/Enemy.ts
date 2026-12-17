@@ -23,9 +23,13 @@ export abstract class Enemy {
     attack(opponent: Enemy): void {
         const miss = randint(1, CONFIG.MISS_CHANCE);
         if (miss === 1) return;
+
+        this.performAttack(opponent);
     }
 
+    protected abstract performAttack(opponent: Enemy): void;
+
     toString(): string {
-        return `HP: ${this._currentHp}, Max HP: ${this._maxHp}`;
+        return `HP: ${this._currentHp}, Max HP: ${this._maxHp}, Status: ${this.isAlive ? "Alive" : "Dead"}`;
     }
 }
