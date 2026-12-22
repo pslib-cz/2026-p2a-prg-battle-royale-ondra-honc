@@ -1,8 +1,8 @@
 import { Enemy } from "../Enemy";
 import { KNIGHT_CONFIG } from "../Config/KNIGHT_CONFIG";
 
-class Knight extends Enemy {
-    constructor(maxHp: number) { super(maxHp, maxHp) };
+export class Knight extends Enemy {
+    constructor(maxHp: number = KNIGHT_CONFIG.HP) { super(maxHp, maxHp) };
 
     protected override performAttack(opponent: Enemy): void {
         opponent.recieveDamage(KNIGHT_CONFIG.ATTACK_DAMAGE);
