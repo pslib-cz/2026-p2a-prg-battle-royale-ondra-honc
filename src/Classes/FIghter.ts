@@ -7,4 +7,5 @@ class Fighter extends Enemy {
     protected override performAttack(opponent: Enemy): void {
         opponent.recieveDamage(FIGHTER_CONFIG.ATTACK_DAMAGE);
     }
+    
 }
