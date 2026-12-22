@@ -7,4 +7,8 @@ export class DemonHunter extends Enemy {
     protected override performAttack(opponent: Enemy): void {
         
     }
+
+    override toString(): string {
+        return `DEMON HUNTER: HP: ${this._currentHp}, Max HP: ${this._maxHp}, Status: ${this.isAlive ? "Alive" : "Dead"}`;
+    }
 }

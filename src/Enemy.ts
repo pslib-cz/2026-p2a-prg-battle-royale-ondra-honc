@@ -23,6 +23,7 @@ export abstract class Enemy {
     attack(opponent: Enemy): void {
         const miss = randint(1, CONFIG.MISS_CHANCE);
         if (miss === 1) return;
+        
 
         this.performAttack(opponent);
     }

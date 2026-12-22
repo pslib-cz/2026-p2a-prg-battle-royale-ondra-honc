@@ -11,11 +11,12 @@ export class Mage extends Enemy {
         if (fireball === 1 && this._currentMana >= SPELL_CONFIG.FIREBALL_COST) {
             dmg = SPELL_CONFIG.FIREBALL_DAMAGE;
             this._currentMana -= SPELL_CONFIG.FIREBALL_COST;
+            console.log("Mage casted: fireball");
         }
         opponent.recieveDamage(dmg);
     }
 
     override toString(): string {
-        return `Max Mana: ${this._maxHp}, Current Mana: ${this._currentMana}, HP: ${this._currentHp}, Max HP: ${this._maxHp}, Status: ${this.isAlive ? "Alive" : "Dead"}`;
+        return `MAGE: Max Mana: ${this._maxMana}, Current Mana: ${this._currentMana}, HP: ${this._currentHp}, Max HP: ${this._maxHp}, Status: ${this.isAlive ? "Alive" : "Dead"}`;
     }
 }

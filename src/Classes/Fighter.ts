@@ -9,6 +9,6 @@ export class Fighter extends Enemy {
     }
 
     override toString(): string {
-        return `HP: ${this._currentHp}, Max HP: ${this._maxHp}, Status: ${this.isAlive ? "Alive" : "Dead"}`;
+        return `FIGHTER: HP: ${this._currentHp}, Max HP: ${this._maxHp}, Status: ${this.isAlive ? "Alive" : "Dead"}`;
     }
 }

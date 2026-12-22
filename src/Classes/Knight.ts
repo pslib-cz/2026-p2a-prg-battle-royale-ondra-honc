@@ -11,4 +11,8 @@ export class Knight extends Enemy {
     override recieveDamage(amount: number): void {
         this._currentHp -= (amount - KNIGHT_CONFIG.BLOCK_VALUE);
     }
+
+    override toString(): string {
+        return `KNIGHT: HP: ${this._currentHp}, Max HP: ${this._maxHp}, Status: ${this.isAlive ? "Alive" : "Dead"}`;
+    }
 }
