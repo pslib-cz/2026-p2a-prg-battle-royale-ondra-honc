@@ -1,6 +1,7 @@
 export const SPELL_CONFIG: { [key: string]: number } = {
-    FIREBALL: 15,
-    FIREBALL_CHANCE: 30 //1 in 30
+    FIREBALL_COST: 15,
+    FIREBALL_CHANCE: 30, //1 in 30
+    FIREBALL_DAMAGE: 25
 }
 
 export const MAGE_CONFIG: { [key: string]: number } = {
