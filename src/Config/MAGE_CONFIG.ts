@@ -6,6 +6,6 @@ export const SPELL_CONFIG: { [key: string]: number } = {
 
 export const MAGE_CONFIG: { [key: string]: number } = {
     HP: 75,
-    ATTACK_DAMAGE: 15,
+    ATTACK_DAMAGE: 7,
     MAX_MANA: 100,
 }
